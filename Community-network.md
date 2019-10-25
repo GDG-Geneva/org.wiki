@@ -1,6 +1,7 @@
 # Global network
 
 * [GDG global network](https://www.meetup.com/fr-FR/pro/gdg/)
+* [Google Developer Communities](https://developers.google.com/community/gdg)
 
 # Close communities
 
