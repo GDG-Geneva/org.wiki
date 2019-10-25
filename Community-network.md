@@ -6,6 +6,7 @@
 
 ## Contacted and/or met so far
 
+* GDG Leads Europe – _Olivier & Giorgio, 10.2019_
 * GDG Fribourg · Jacques Supick – _Olivier & Giorgio, 10.2019_
 * GDG Nantes · Julien – _Olivier, 10.2018_
 * GDG Pisa · Nicola Corti — _Olivier, 09-10.2019_
