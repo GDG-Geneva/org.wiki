@@ -10,7 +10,7 @@
 * [GDG Naming Guidelines](https://developers.google.com/community/gdg/brand-guidelines)
 * [GDG Chapter logo generator](https://gdg-chapter-lockup-generator.appspot.com)
 
-# For animators
+# For animators
 
 ## Content
 
