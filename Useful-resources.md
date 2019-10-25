@@ -9,3 +9,9 @@
 
 * [GDG Naming Guidelines](https://developers.google.com/community/gdg/brand-guidelines)
 * [GDG Chapter logo generator](https://gdg-chapter-lockup-generator.appspot.com)
+
+# For animators
+
+## Content
+
+* [Content bundles](https://drive.google.com/corp/drive/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U) for the GDG communities with technical content
